@@ -7,112 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0f1f4b;
-    --panel: #0a1536;
-    --line: #1b2f6b;
-    --accent: #ffd23f;
-    --text: #eef1fa;
-    --muted: #b4bddb;
-  }
-  body.on-contact {
-    --bg: #ffd23f;
-    --panel: #ffe27d;
-    --line: #0f1f4b;
-    --accent: #0f1f4b;
-    --text: #0f1f4b;
-    --muted: #2b3a6b;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Noto Sans KR", sans-serif;
-    line-height: 1.8;
-    font-size: 17px;
-    display: flex;
-    flex-direction: column;
-    transition: background .3s, color .3s;
-  }
-  a { color: inherit; }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-  .wrap { max-width: 880px; width: 100%; margin: 0 auto; padding: 0 24px; }
-
-  nav { padding: 20px 0; }
-  nav .wrap { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
-  nav button {
-    background: none; border: 0; cursor: pointer;
-    color: var(--muted); font: inherit; font-size: 15px;
-    padding: 4px 12px; border-radius: 999px;
-  }
-  nav button:hover { color: var(--accent); }
-  nav button[aria-current="page"] { color: var(--accent); font-weight: 900; background: var(--line); }
-
-  main { flex: 1; display: flex; align-items: center; padding: 16px 0 32px; }
-  .page { display: none; width: 100%; }
-  .page.active { display: block; animation: fade .35s ease; }
-  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-
-  .accent { color: var(--accent); font-weight: 900; }
-  h1 {
-    color: var(--accent); font-weight: 900;
-    font-size: clamp(60px, 14vw, 132px);
-    line-height: 1.05; letter-spacing: -0.02em;
-  }
-  h2 {
-    color: var(--accent); font-weight: 900;
-    font-size: clamp(30px, 6vw, 40px);
-    margin-bottom: 28px;
-  }
-  h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-  .lead { margin-top: 28px; max-width: 30em; font-size: clamp(19px, 2.6vw, 24px); line-height: 1.6; }
-  .sub { margin-top: 16px; color: var(--muted); }
-  .start {
-    margin-top: 36px; background: var(--accent); color: var(--bg);
-    border: 0; font: inherit; font-weight: 900; font-size: 17px;
-    padding: 12px 28px; border-radius: 999px; cursor: pointer;
-  }
-
-  .about-list { list-style: none; display: grid; gap: 18px; }
-  .about-list li { padding-left: 20px; border-left: 4px solid var(--accent); }
-  .about-list b { display: block; font-weight: 900; color: var(--accent); }
-  .about-list span { color: var(--muted); }
-
-  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 36px; }
-  .cols h3 { color: var(--accent); font-weight: 900; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
-  .tags li { background: var(--line); padding: 4px 14px; border-radius: 999px; font-size: 15px; }
-
-  .project {
-    background: var(--panel); border: 1px solid var(--line);
-    border-left: 6px solid var(--accent); padding: 24px 28px;
-  }
-  .project h3 { color: var(--accent); font-weight: 900; }
-  .project p { color: var(--muted); margin-top: 6px; }
-
-  .contact-links a { font-weight: 900; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-  .contact-links { margin-top: 18px; }
-
-  .pager { padding: 18px 0 28px; }
-  .pager .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-  .pager button {
-    background: none; color: var(--accent); border: 2px solid var(--accent);
-    font: inherit; font-weight: 900; font-size: 15px;
-    padding: 8px 20px; border-radius: 999px; cursor: pointer; min-width: 110px;
-  }
-  .pager button:hover:not(:disabled) { background: var(--accent); color: var(--bg); }
-  .pager button:disabled { opacity: .3; cursor: default; }
-  .dots { display: flex; gap: 8px; }
-  .dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
-  .dots span.on { background: var(--accent); }
-
-  @media (prefers-reduced-motion: reduce) {
-    .page.active { animation: none; }
-    body { transition: none; }
-  }
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -159,10 +54,8 @@
 
     <section class="page" id="projects">
       <h2>프로젝트</h2>
-      <div class="project">
-        <h3>GitHub Pages 포트폴리오</h3>
-        <p>지금 보고 있는 이 페이지예요. 앞으로 만드는 프로젝트를 여기에 차곡차곡 추가할 예정입니다.</p>
-      </div>
+      <!-- 카드는 js/data.js의 PROJECT_DATA를 바탕으로 ProjectListView가 생성 -->
+      <div class="project-list" id="project-list"></div>
     </section>
 
     <section class="page" id="contact">
@@ -185,59 +78,14 @@
   </div>
 </div>
 
-<script>
-  var pages = [
-    { id: "home", label: "홈" },
-    { id: "about", label: "소개" },
-    { id: "learning", label: "공부 중" },
-    { id: "projects", label: "프로젝트" },
-    { id: "contact", label: "연락" }
-  ];
-  var current = 0;
-  var menu = document.getElementById("menu");
-  var dots = document.getElementById("dots");
-  var prev = document.getElementById("prev");
-  var next = document.getElementById("next");
-
-  pages.forEach(function (p, i) {
-    var b = document.createElement("button");
-    b.textContent = p.label;
-    b.addEventListener("click", function () { go(i); });
-    menu.appendChild(b);
-    dots.appendChild(document.createElement("span"));
-  });
-
-  function go(i) {
-    if (i < 0 || i >= pages.length) return;
-    current = i;
-    pages.forEach(function (p, k) {
-      document.getElementById(p.id).classList.toggle("active", k === i);
-      var b = menu.children[k];
-      if (k === i) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
-      dots.children[k].classList.toggle("on", k === i);
-    });
-    document.body.classList.toggle("on-contact", pages[i].id === "contact");
-    prev.disabled = i === 0;
-    next.disabled = i === pages.length - 1;
-    if (location.hash !== "#" + pages[i].id) history.replaceState(null, "", "#" + pages[i].id);
-    window.scrollTo(0, 0);
-  }
-
-  function fromHash() {
-    var id = location.hash.replace("#", "");
-    var i = pages.findIndex(function (p) { return p.id === id; });
-    go(i < 0 ? 0 : i);
-  }
-
-  prev.addEventListener("click", function () { go(current - 1); });
-  next.addEventListener("click", function () { go(current + 1); });
-  document.getElementById("start").addEventListener("click", function () { go(1); });
-  window.addEventListener("hashchange", fromHash);
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "ArrowLeft") go(current - 1);
-    if (e.key === "ArrowRight") go(current + 1);
-  });
-  fromHash();
-</script>
+<!-- 순서 중요: 데이터 → 클래스 → 조립(main) -->
+<script src="js/data.js"></script>
+<script src="js/Page.js"></script>
+<script src="js/PageNavigator.js"></script>
+<script src="js/NavigationView.js"></script>
+<script src="js/Project.js"></script>
+<script src="js/ProjectCatalog.js"></script>
+<script src="js/ProjectListView.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

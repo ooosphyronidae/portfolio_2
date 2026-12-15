@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>포트폴리오 객체 확인 테스트</title>
+<style>
+  body { font-family: sans-serif; max-width: 860px; margin: 32px auto; padding: 0 16px; line-height: 1.6; }
+  h1 { font-size: 22px; }
+  #summary { font-weight: bold; margin: 12px 0 20px; }
+  li { margin: 4px 0; }
+  .pass { color: #1a7f37; }
+  .fail { color: #cf222e; }
+  .group { margin-top: 18px; font-weight: bold; }
+  #sandbox { display: none; }
+</style>
+</head>
+<body>
+<h1>포트폴리오 객체 확인 테스트</h1>
+<p>이 페이지를 브라우저로 열면 자동으로 실행됩니다. (README의 확인 사례 번호와 같습니다)</p>
+<div id="summary"></div>
+<ul id="results"></ul>
+
+<!-- NavigationView 테스트용 가짜 화면 -->
+<div id="sandbox"></div>
+
+<script src="js/Page.js"></script>
+<script src="js/PageNavigator.js"></script>
+<script src="js/NavigationView.js"></script>
+<script src="js/Project.js"></script>
+<script src="js/ProjectCatalog.js"></script>
+<script src="js/ProjectListView.js"></script>
+<script src="tests.js"></script>
+</body>
+</html>

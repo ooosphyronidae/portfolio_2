@@ -5,9 +5,8 @@
 
 - 실행 페이지: https://ooosphyronidae.github.io/portfolio_2/
 - 확인 테스트: https://ooosphyronidae.github.io/portfolio_2/test.html
-- 개선 전 코드: [`개선 전 원본` 커밋](../../commit/커밋번호) ← 첫 커밋 링크로 교체
-- 변경 내용 비교: [개선 전 → 후 diff](../../compare/커밋번호...main) ← 첫 커밋 번호로 교체
-
+- 개선 전 코드: [`개선 전 원본` 커밋](https://github.com/ooosphyronidae/portfolio_2/commit/57474088b434df34a1db9b9a6e9c46f9a75f1de5)
+- 변경 내용 비교: [개선 전 → 후 diff](https://github.com/ooosphyronidae/portfolio_2/compare/57474088b434df34a1db9b9a6e9c46f9a75f1de5...main)
 ## 실행 방법
 
 - **브라우저에서 보기**: 위 GitHub Pages 주소로 접속하거나, 내려받은 폴더의 `index.html`을 더블클릭해서 엽니다. 빌드나 설치 과정은 없습니다.
